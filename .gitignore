@@ -1,0 +1,48 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+tests/e2e/node_modules/
+tests/e2e/test-results/
+playwright-report/
+test-results/
+
+# Runtime storage (preserve directory placeholders only)
+storage/documents/*
+!storage/documents/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+storage/temp/*
+!storage/temp/.gitkeep
+
+# Logs & OS
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

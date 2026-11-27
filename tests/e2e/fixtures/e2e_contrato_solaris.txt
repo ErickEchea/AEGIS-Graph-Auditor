@@ -1,0 +1,7 @@
+CONTRATO DE SUMINISTRO VEGA-01
+
+CLÁUSULA 1. OBJETO Y VIGENCIA
+Proveedor Solaris S.A. suministra infraestructura de servidores para el Proyecto Vega por un valor de USD 150,000 con vigencia desde el 2026-01-20 hasta el 2027-01-20.
+
+CLÁUSULA 7. PENALIZACIONES
+Proveedor Solaris S.A. acepta una cláusula de penalización del 7% mensual por retrasos mayores a 5 días hábiles en los entregables del Proyecto Vega, salvo fuerza mayor.

@@ -1,0 +1,12 @@
+[DOCUMENTO SINTÉTICO DE DEMOSTRACIÓN — AEGIS GRAPH AUDITOR]
+
+CONTRATO MARCO DE INFRAESTRUCTURA CLOUD — PROYECTO X (REF. CNT-ALFA-2026)
+
+CLÁUSULA 1. PARTES, OBJETO Y VIGENCIA
+Proveedor Alfa S.A. presta servicios de infraestructura cloud administrada para el Proyecto X de Corporación Helios por un importe anual de USD 180,000, con vigencia desde el 2026-01-10 hasta el 2027-01-10.
+
+CLÁUSULA 4. CONFIDENCIALIDAD Y SEGURIDAD
+Proveedor Alfa S.A. se obliga a mantener estricta confidencialidad durante 5 años sobre toda la documentación técnica y datos procesados para el Proyecto X, cumpliendo con la norma ISO 27001.
+
+CLÁUSULA 8. PENALIZACIONES POR RETRASO
+Proveedor Alfa S.A. acepta una cláusula de penalización del 5% mensual sobre el valor facturado por retrasos mayores a 5 días hábiles en entregables críticos del Proyecto X, salvo casos acreditados de fuerza mayor.

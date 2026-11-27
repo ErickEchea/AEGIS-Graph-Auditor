@@ -1,0 +1,9 @@
+[DOCUMENTO SINTÉTICO DE DEMOSTRACIÓN — AEGIS GRAPH AUDITOR]
+
+ADENDA MODIFICATORIA 01 — CONTRATO CNT-ALFA-2026 (PROYECTO X)
+
+CLÁUSULA 1. ACTUALIZACIÓN ECONÓMICA Y DE VIGENCIA
+Las partes acuerdan modificar el contrato de Proveedor Alfa S.A. para el Proyecto X: el presupuesto actualizado asciende a USD 235,000 y la fecha de vencimiento se adelanta al 2026-11-30.
+
+CLÁUSULA 8. REVISIÓN DE PENALIZACIONES
+Para los entregables de la fase 2 del Proyecto X, Proveedor Alfa S.A. acepta una penalización revisada del 10% mensual por retrasos mayores a 10 días hábiles, salvo casos de fuerza mayor debidamente notificados.

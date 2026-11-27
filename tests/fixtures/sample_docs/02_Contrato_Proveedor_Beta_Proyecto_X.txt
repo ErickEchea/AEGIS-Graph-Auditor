@@ -1,0 +1,9 @@
+[DOCUMENTO SINTÉTICO DE DEMOSTRACIÓN — AEGIS GRAPH AUDITOR]
+
+CONTRATO DE SUMINISTRO DE TELEMETRÍA INDUSTRIAL — PROYECTO X (REF. CNT-BETA-2026)
+
+CLÁUSULA 1. OBJETO Y MONTO
+Proveedor Beta S.L. suministra sensores industriales de telemetría y monitoreo continuo al Proyecto X de Corporación Helios por un monto total de USD 145,000, con vigencia desde el 2026-02-01 hasta el 2027-02-01.
+
+CLÁUSULA 7. PENALIZACIÓN POR INCUMPLIMIENTO DE PLAZOS
+Proveedor Beta S.L. queda sujeto a una cláusula de penalización del 5% mensual sobre el valor facturado por retrasos mayores a 5 días hábiles en entregables del Proyecto X, salvo casos acreditados de fuerza mayor.
